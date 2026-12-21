@@ -9,3 +9,5 @@ Le téléphone et la tablette ne sont jamais verrouillés.
 
 Le fichier se modifie depuis le bouton « Verrouiller le G6 » des applis du téléphone
 (clé GitHub limitée à ce dépôt), ou directement ici sur GitHub.
+
+Le dossier `tests/` sert uniquement aux tests automatiques des applis (verrou forcé à oui / non) ; il ne verrouille rien.
